@@ -1,0 +1,25 @@
+.codio-assessment-llm-evaluation {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.codio-assessment-llm-evaluation-info {
+  flex: 1 1 auto;
+}
+
+.codio-assessment-llm-evaluation-title,
+.codio-assessment-llm-evaluation-points {
+  font-weight: bold;
+}
+
+.codio-assessment-llm-evaluation-score {
+  flex: 0 0 30px;
+}
+
+.codio-assessment-llm-evaluation-score-input {
+  margin-top: 8px;
+}
+
+.codio-assessment-llm-evaluation-feedback-textarea {
+  width: 100%;
+}
