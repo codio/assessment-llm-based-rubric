@@ -1,0 +1,15 @@
+{
+  "name": "LLM Rubric Autograde",
+  "type": "assessment",
+  "properties": {
+    "type": "llm-based-rubric",
+    "icon": "./icon.svg",
+    "gradingControls": {
+      "points": true,
+      "solutions": true,
+      "llmRubrics": true,
+      "definedNumberOfAttempts": true,
+      "rationale": true
+    }
+  }
+}
